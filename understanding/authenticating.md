@@ -8,7 +8,8 @@ This document will cover the various methods, and give our recommendations for w
 There are a number of approaches to connect permissions to users.
 For the most part, we recommend using role based access control (RBAC), where you define roles that have certain permissions, and then allow users to assume those roles.
 This is in contrast to user-based access control, where you define permissions for each individual user, or access control lists, where you define permissions for each individual resource.
-In RBAC, a given user may have the ability to assume different roles in different contexts, and the permissions of the user are determined by the role they assume.
+In RBAC, a given user may have the ability to assume different roles in different contexts, and the permissions of the user are determined by the role they assume. 
+The AWS permission model is built on this idea.
 Speaking more generally, RBAC allows an "entity" to assume a role -- in AWS, that entity could be a human user or another resource (like an EC2 instance or a GitHub Actions Workflow).
 
 In AWS, you can create roles in the IAM section of the AWS Console, or you can provision permission sets in IAM Identity Center, which will automatically create a role for you.
